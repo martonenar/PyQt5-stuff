@@ -1,6 +1,5 @@
 import sys
 from PyQt5.QtWidgets import QApplication, QLabel, QWidget, QPushButton, QVBoxLayout, QHBoxLayout
-from PyQt5.QtGui import QFont, QFontDatabase
 from PyQt5.QtCore import Qt, QTimer, QTime
 
 
